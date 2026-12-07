@@ -64,17 +64,17 @@
 </p>
 
 <p>
-<b><samp>build&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></b>
-<img src="https://img.shields.io/badge/Nx-14171F?style=flat&logo=nx&logoColor=white" />
-</p>
-
-<p>
 <b><samp>devops&nbsp;&nbsp;&nbsp;&nbsp;</samp></b>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Apache-D22128?style=flat&logo=apache&logoColor=white" />
 <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white" />
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
+</p>
+
+<p>
+<b><samp>build&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></b>
+<img src="https://img.shields.io/badge/Nx-14171F?style=flat&logo=nx&logoColor=white" />
 </p>
 
 # ◣
